@@ -11,9 +11,10 @@
 ![Capture d'écran 2025-02-23 034443](https://github.com/user-attachments/assets/61b96cc1-632f-4fb1-ae38-e499588f9417)
 
 - copier les et aller les coller dans votre dossier `share/roms`
-> (pour les stockages supplémentaires, dans celui où sont vos roms)
+> pour les stockages supplémentaires, dans celui où sont vos roms
 ## Structure des dossiers de patch
-- Vous pouvez constater que de nouveaux dossiers, finissant tous par "**-patches**", sont apparus avec vos roms
+- Vous pouvez constater que de nouveaux dossiers sont apparus avec vos roms
+> le nom des dossiers correspond à: **nom exacte de la rom concernée + -patches**
 
 ![Capture d'écran 2025-02-23 040633](https://github.com/user-attachments/assets/c2394b51-f61a-4a5d-ada2-586eaea173fa)
 
