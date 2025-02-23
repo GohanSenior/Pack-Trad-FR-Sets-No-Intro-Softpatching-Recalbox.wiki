@@ -5,7 +5,8 @@
 ![dl](https://github.com/user-attachments/assets/42880c08-b8aa-4a19-b052-f95065aa423f)
 
 ## Récupération et copie des patchs
-- décompresser le zip (7zip ou WinRAR est conseillé)
+- décompresser le zip
+> 7zip ou WinRAR est conseillé
 - Dans le dossier ainsi extrait, sélectionner les dossiers systèmes souhaités
 
 ![Capture d'écran 2025-02-23 034443](https://github.com/user-attachments/assets/61b96cc1-632f-4fb1-ae38-e499588f9417)
