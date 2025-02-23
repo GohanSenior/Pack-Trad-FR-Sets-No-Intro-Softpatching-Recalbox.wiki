@@ -24,7 +24,7 @@
 > *: fichier de l'auteur du patch pour archive.
 
 - le nom du patch se lit ainsi:
-  - InitialduNomduJeux_langue_Auteur_version_variante
+  - InitialduNomduJeu_langue_Auteur_version_variante
 
 > ex: Mega Man 6 (USA)
 
